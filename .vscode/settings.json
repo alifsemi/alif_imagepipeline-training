@@ -10,6 +10,6 @@
     "debug.showInStatusBar": "never",
     "cmsis-csolution.autoDebugLaunch": false,
     "clangd.arguments": [
-        "--compile-commands-dir=/Users/karolsaja/Developer/Labs/ADI training 2026/project_new_sections/out/imagepipeline/AppKit-E8-HE/debug"
+        "--compile-commands-dir=${workspaceFolder}/out/imagepipeline/AppKit-E8-HE/debug"
     ],
 }
